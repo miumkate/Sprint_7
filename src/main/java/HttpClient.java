@@ -45,15 +45,6 @@ public abstract class HttpClient {
                 .spec(baseResponseSpecification());
     }
 
-    protected ValidatableResponse doPostRequest(String path, Object body, Map<String,String> params){
-        return given()
-                .spec(baseRequestSpecification())
-                .body(body)
-                .params(params)
-                .post(path)
-                .then()
-                .spec(baseResponseSpecification());
-    }
 }
 
 
